@@ -1,7 +1,7 @@
 {
-  "version_windows": "5.2.4",
-  "version_apk": "5.2.4",
-  "windows_url": "https://github.com/homerdhalor/proto-updates/releases/download/v5.2.4/PROTO_Scanner_v5.2.4_Setup.exe",
-  "apk_url": "https://github.com/homerdhalor/proto-updates/releases/download/v5.2.4/app-releaseV5.2.4.apk",
+  "version_windows": "5.2.5",
+  "version_apk": "5.2.5",
+  "windows_url": "https://github.com/homerdhalor/proto-updates/releases/download/v5.2.5/PROTO_Scanner_v5.2.5_Setup.exe",
+  "apk_url": "https://github.com/homerdhalor/proto-updates/releases/download/v5.2.5/app-releaseV5.2.5.apk",
   "changelog": "carotte"
 }
